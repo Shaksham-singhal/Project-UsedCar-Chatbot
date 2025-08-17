@@ -1,4 +1,5 @@
-![image](https://github.com/user-attachments/assets/982f7486-0c44-412d-a5fd-2b7f089a4f71)
+<img width="1521" height="327" alt="image" src="https://github.com/user-attachments/assets/87033984-2e56-42c4-a0eb-5b7ea5bcff38" />
+
 
 # CAR CHATBOT
 
